@@ -4,7 +4,9 @@ An analysis of 96,211 delivered orders from the Olist Brazilian E-Commerce Publi
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/hlobisile.zulu/viz/E-CommerceOperationsKPIDashboard/Dashboard1)
 
-![Dashboard](images/dashboard.png)
+![Dashboard](
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/520257d5-9d58-41fe-8d88-32dbffdb9cd5" />
+)
 
 ## Question
 How did the business perform month to month, and which months stand out?
