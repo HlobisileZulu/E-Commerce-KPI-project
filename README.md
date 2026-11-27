@@ -4,7 +4,8 @@ An analysis of 96,211 delivered orders from the Olist Brazilian E-Commerce Publi
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/hlobisile.zulu/viz/E-CommerceOperationsKPIDashboard/Dashboard1)
 
-![Dashboard] <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/41362294-fa78-4108-b16b-53cc07172db4" />
+##Dashboard Image
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/41362294-fa78-4108-b16b-53cc07172db4" />
 
 
 ## Question
